@@ -45,7 +45,7 @@ public static ReduxReducer<AppState> AppStateReducer(AppState inital)
              .WhenActionHasType<AddValue>(ReducerAddValue)
              .WhenActionHasType<RemoveLastValue>(ReducerRemoveLast)
              .WhenActionIsUnknown(state => state) // do nothing to state
-             .WhenStateIsNullOrUndefined(() => initial)
+             .WhenStateIsUndefinedOrNull(() => initial)
              .Build();
 }
 ```
