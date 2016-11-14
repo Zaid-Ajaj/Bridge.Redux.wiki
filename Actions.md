@@ -20,13 +20,13 @@ Observations:
 2. Using fields instead of properties
 3. No `type` property 
 
-### No `[ObjectLiteral]` attribute
+### No [ObjectLiteral] attribute
 Using `[ObjectLiteral]` will erase the type `AddValue` at run-time and make it an `Object` which is not what we want because later on we will need the type information at run-time as well. 
 
 ### Using fields instead of properties
 As a consequence of not using `[ObjectLiteral]`, we use fields instead of "Properties" because otherwise the properties are translated into `getter` and `setter` methods. 
 
-### No `type` property
+### No type property
 By default, this library will inject this `type` property at run-time to equal `typeof(TAction).FullName` right before we `dispatch` this action from the store. This way every action satisfies the requirment implicitly! 
 
 Next is [Reducers](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Reducers)
