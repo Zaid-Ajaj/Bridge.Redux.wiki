@@ -4,3 +4,4 @@ Bridge.Redux is a library that wraps the [Redux](https://github.com/reactjs/redu
 2. [Application State](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Application-State)
 3. [Actions](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Actions)
 4. [Reducers](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Reducers)
+5. [Store](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Store)
