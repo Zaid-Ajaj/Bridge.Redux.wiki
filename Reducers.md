@@ -36,7 +36,7 @@ public static AppState ReducerRemoveLast(AppState current, RemoveLastValue actio
 }
 ```
 
-## Composing these pure reducer into one reducer using `BuildReducer` DSL
+## Composing these pure reducers into one reducer
 ```csharp
 public static ReduxReducer<AppState> AppStateReducer(AppState inital) 
 {
@@ -49,13 +49,15 @@ public static ReduxReducer<AppState> AppStateReducer(AppState inital)
              .Build();
 }
 ```
-## Defining the pure reducers inline as lambda expressions
+## Or defining the pure reducers inline as lambda expressions
 ```csharp
 var counterReducer = 
     BuildReducer
       .For<Counter>() 
       .WhenActionHasType<IncrementValue>((state, action) =>
       {
+          // state has type Counter, 
+          // action has type IncrementValue
           return new Counter { Value = state.Value + 1 };
       }) 
       .WhenActionHasType<DecrementValue>((state, action) =>
