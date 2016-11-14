@@ -1,5 +1,4 @@
-# Usage with [Bridge.React](https://github.com/ProductiveRage/Bridge.React)
-First install the ReactRedux library, this library depends on `Bridge.React` and `Bridge.Redux`
+First install the ReactRedux library, this library depends on [Bridge.React](https://github.com/ProductiveRage/Bridge.React) and Bridge.Redux
 ```
 Install-Package Bridge.ReactRedux
 ```
