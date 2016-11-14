@@ -1,4 +1,4 @@
-Actions in Redux describe what changes in your application state object. Idiomatic actions in javascript are simple object literals with the requirement of a `type` property attached to them. 
+Actions in Redux describe what changes in your application state object. Idiomatic actions in javascript are simple object literals with the requirement of a `type` property attached to them. In C# we will stil use a class to hold the data, but with subtle differences.
 
 ### Example
 ```csharp
