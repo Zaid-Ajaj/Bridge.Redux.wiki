@@ -4,7 +4,7 @@ Actions in Redux describe what changes in your application state object. Idiomat
 2. Use fields instead of properties
 3. No `type` property 
 
-### Examples
+### Examples of the preferred way to model actions
 ```csharp
 // empty class, which is fine to use
 class EnableItemVisibility { }
