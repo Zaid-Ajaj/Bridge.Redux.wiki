@@ -54,16 +54,14 @@ public static ReduxReducer<AppState> AppStateReducer(AppState inital)
 var counterReducer = 
     BuildReducer
       .For<Counter>() 
-      .WhenActionHasType<IncrementValue>((state, action) =>
+      .WhenActionHasType<IncrementByOne>((state, action) =>
       {
           // state has type Counter, 
           // action has type IncrementValue
           return new Counter { Value = state.Value + 1 };
       }) 
-      .WhenActionHasType<DecrementValue>((state, action) =>
-      {
-          return new Counter { Value = state.Value - 1 };
-      })
+      .WhenActionHasType<DecrementByOne>((state, action) => new Counter { Value = state.Value - 1 })
       .Build();
 ```
 
+Next is [Store](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Store)
