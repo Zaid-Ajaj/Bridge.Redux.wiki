@@ -49,4 +49,19 @@ public static ReduxReducer<AppState> AppStateReducer(AppState inital)
              .Build();
 }
 ```
+## Defining the pure reducers inline as lambda expressions
+```csharp
+var counterReducer = 
+    BuildReducer
+      .For<Counter>() 
+      .WhenActionHasType<IncrementValue>((state, action) =>
+      {
+          return new Counter { Value = state.Value + 1 };
+      }) 
+      .WhenActionHasType<DecrementValue>((state, action) =>
+      {
+          return new Counter { Value = state.Value - 1 };
+      })
+      .Build();
+```
 
