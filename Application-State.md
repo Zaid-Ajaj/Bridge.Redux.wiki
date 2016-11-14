@@ -24,4 +24,4 @@ var state = new AppState
 // Javascript
 var state = { someCounter: 1, appName: "MyApp", values = ["Apple", "Banana"] };
 ```
-Your state object is ready!
+Your state object is ready! Next is [Actions](https://github.com/Zaid-Ajaj/Bridge.Redux/wiki/Actions)
