@@ -1,12 +1,11 @@
 Actions in Redux describe what changes in your application state object. Idiomatic actions in javascript are simple object literals with the requirement of a `type` property attached to them. In C# we will use a class to hold the data, but with subtle differences.
 
-### Example
+### Examples
 ```csharp
 // empty class, which is fine to use
 class EnableItemVisibility { }
 
 // This actions says that a value should be added 
-// with payload included
 class AddValue
 {
     // data associated with action
