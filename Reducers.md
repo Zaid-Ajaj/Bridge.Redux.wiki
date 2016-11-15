@@ -35,6 +35,7 @@ public static AppState ReducerRemoveLast(AppState current, RemoveLastValue actio
     };
 }
 ```
+Here, `ReducerAddValue` and `ReducerRemoveLast` are both pure reducer functions. 
 
 ## Composing these pure reducers into one reducer
 ```csharp
@@ -49,6 +50,8 @@ public static ReduxReducer<AppState> AppStateReducer(AppState inital)
              .Build();
 }
 ```
+The `ReduxReducer<AppState>` is a just a wrapper class for a reducer function. 
+
 ## Or defining the pure reducers inline as lambda expressions
 ```csharp
 var counterReducer = 
