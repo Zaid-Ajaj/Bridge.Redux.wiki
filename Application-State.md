@@ -1,4 +1,4 @@
-In javascript, the convension is that the application state object is usually a simple object literal containing all the data your application needs. Following this same convension, your state object in C# is a class that only holds data with no methods or behavior. To ensure this, you must add the `[ObjectLiteral]` attribute to your class that will translate your C# state class to a simple object literal.
+In javascript with Redux, the convension is that the application state object is usually a simple object literal containing all the data your application needs. Following this same convension, your state object in C# is a class that only holds data with no methods or behavior. To ensure this, you must add the `[ObjectLiteral]` attribute to your class that will translate your C# state class to a simple object literal.
 
 ### Example
 ```csharp
