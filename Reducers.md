@@ -60,7 +60,7 @@ var counterReducer =
       .WhenActionHasType<IncrementByOne>((state, action) =>
       {
           // state has type Counter, 
-          // action has type IncrementValue
+          // action has type IncrementByOne
           return new Counter { Value = state.Value + 1 };
       }) 
       .WhenActionHasType<DecrementByOne>((state, action) => new Counter { Value = state.Value - 1 })
